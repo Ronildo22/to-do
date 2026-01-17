@@ -1,0 +1,8 @@
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+poetry.lock
+pyproject.toml
+.venv/
+AGENTS.md
